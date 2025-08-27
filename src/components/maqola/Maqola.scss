@@ -1,0 +1,62 @@
+.container {
+  padding: 20px;
+
+
+    h1 {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    h3 {
+      font-size: 16px;
+      font-weight: 400;
+      margin-bottom: 8px;
+      color: #555;
+      line-height: 1.5;
+    }
+
+    p {
+      font-size: 14px;
+      font-weight: 500;
+      color: #0077cc;
+      margin-bottom: 12px;
+    }
+
+    span {
+      align-self: flex-start;
+      background: #f4f4f4;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .maqolacard {
+        background: #fff;
+        border-radius: 12px;
+        padding: 16px;
+        box-shadow: 0 4px 10px rgba(78, 80, 76, 0.1);
+        transition: all 0.3s ease;
+        text-align: start;
+
+        &:hover {
+            box-shadow: 5px 8px 18px rgba(189, 10, 10, 0.15);
+        }
+
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: #222;
+            margin-top: 7px;
+            margin-bottom: 10px;
+        }
+        p{
+            margin-bottom: 10px;
+            color: rgb(156, 94, 17);
+        }
+    }
+
+}

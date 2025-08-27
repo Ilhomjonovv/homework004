@@ -1,0 +1,42 @@
+.container {
+  padding: 20px;
+
+  h2 {
+    align-items: start;
+    margin-bottom: 30px;
+    font-size: 28px;
+    font-weight: 700;
+    color: #de7373;
+  }
+
+    .usercard {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 4px 10px rgba(78, 80, 76, 0.1);
+    transition: all 0.3s ease;
+    text-align: start;
+
+    &:hover {
+      box-shadow: 0 8px 18px rgba(241, 17, 17, 0.15);
+    }
+    h1 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #7e1d1d;
+      margin-top: 7px;
+      margin-bottom: 10px;
+    }
+    p{
+        color: #2111cc;
+    }
+    h2{
+        font-size: 20px;
+    }
+    span{
+        background-color: dodgerblue;
+        color: white;
+    }
+}
+
+}

@@ -1,0 +1,36 @@
+.header{
+    position: sticky;
+    top: 0;
+    z-index: 50;
+
+    background: #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    &__wrapper{
+        display: flex;
+        padding: 20px;
+        justify-content: space-between;
+    }
+    &__item{
+        display: flex;
+        gap: 30px;
+        font-size: 18px;
+        
+        li{
+            list-style: none;
+            a{
+                color: dodgerblue;
+            }
+        }
+    }
+}
+
+
+
+@media (max-width:600px) {
+    .header{
+
+        &__item{
+            display: none;
+        }
+    }
+}
